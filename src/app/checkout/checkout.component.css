@@ -1,0 +1,28 @@
+.checkout-page label {
+  font-size: 14px;
+  
+}
+
+.checkout-page input,
+.checkout-page textarea {
+  background-color: #111;
+  border: 1px solid #333;
+  color: #000000;
+}
+
+.checkout-page input:focus,
+.checkout-page textarea:focus {
+  border-color: #ffc107;
+  box-shadow: none;
+}
+
+.checkout-page img {
+  background: #fff;
+  padding: 4px;
+}
+
+.form-lable::placeholder,
+textarea::placeholder {
+  color: #888;
+}
+

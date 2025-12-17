@@ -1,0 +1,78 @@
+/* BODY */
+body {
+  background-color: #121212;
+  color: #f8f9fa;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* BREADCRUMB */
+.breadcrumb-nav {
+  background-color: rgba(0,0,0,0.7);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+/* PRODUCT IMAGE CARD - GLASS EFFECT */
+.product-image-card {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.product-image-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(255,255,255,0.2);
+}
+
+/* PRODUCT DETAILS CARD */
+.product-details-card {
+  background: rgba(0,0,0,0.6);
+  border: 1px solid rgba(255,255,255,0.15);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.product-details-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(255,255,255,0.2);
+}
+
+/* PRICE GRADIENT */
+.price-gradient {
+  background: linear-gradient(90deg, #ff416c, #ff4b2b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+}
+
+/* ADD TO CART BUTTON GRADIENT */
+.add-cart-btn {
+  background: linear-gradient(90deg, #ff416c, #ff4b2b);
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.add-cart-btn:hover {
+  background: linear-gradient(90deg, #ff4b2b, #ff416c);
+  transform: scale(1.05);
+}
+
+/* ADDITIONAL IMAGES CARD */
+.additional-img-card:hover img {
+  transform: scale(1.1);
+}
+
+/* QUANTITY BUTTONS */
+.btn-outline-warning {
+  border-color: #ffc107;
+  color: #ffc107;
+}
+.btn-outline-warning:hover {
+  background-color: #ffc107;
+  color: #000;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .row.align-items-center {
+    flex-direction: column-reverse;
+  }
+}

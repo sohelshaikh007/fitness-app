@@ -1,0 +1,100 @@
+
+.home-container {
+  padding: 60px 10%;
+  /* background-color: #fff; */
+}
+.main-title{
+    color: #fff;
+}
+
+
+.main-title {
+  text-align: center;
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 18px;
+  color: #fff;
+  margin-bottom: 60px;
+}
+
+.gym-card {
+  display: flex;
+  align-items: center;
+  margin-bottom: 60px;
+  background: #36454F;
+  border-radius: 16px;
+  overflow: hidden;
+  /* box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); */
+}
+
+.gym-card.reverse {
+  flex-direction: row-reverse;
+}
+
+.image {
+  flex: 1.2;
+  min-height: 350px; /* control image height */
+}
+
+.image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* keeps image proportion */
+}
+
+.content {
+  flex: 1;
+  padding: 40px;
+}
+
+.content h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.content p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.btn {
+  padding: 12px 30px;
+  border: none;
+  border-radius: 30px;
+  background-color: #198754;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* .btn:hover {
+  background-color: #b02a37;
+} */
+
+/* Responsive */
+@media (max-width: 768px) {
+  .gym-card,
+  .gym-card.reverse {
+    flex-direction: column;
+  }
+
+  .image {
+    min-height: 220px; /* smaller image on mobile */
+  }
+
+  .content {
+    padding: 25px;
+  }
+}
+
+  .content {
+    padding: 25px;
+  }
+

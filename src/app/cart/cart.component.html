@@ -1,0 +1,189 @@
+<!-- <p class="balm">cart works!</p> -->
+
+<!-- <div class="center text-light">
+    <h3>Your cart is empty</h3>
+    <h4>Add items to it now!</h4>
+    <button class="btn btn-success" routerLink="/home">Shop now!</button>
+</div> -->
+
+
+<!-- <div *ngIf="cartItems.length === 0" class="center text-light" style="margin-left: 500px; margin-top: 250px;">
+    <h3>Your cart is empty</h3>
+    <h4>Add items to it now!</h4>
+    <button class="btn btn-success " routerLink="/product">Shop now!</button>
+</div> -->
+
+<!-- <div *ngFor="let item of cartItems" class="card mb-2">
+    <div class="card-body">
+      <h5>{{ item.brand }}</h5>
+      <p>₹{{ item.price }}</p>
+    </div>
+  </div> -->
+
+
+<!-- <div class="d-sm-flex justify-content-between my-4 pb-4 border-bottom" *ngFor="let item of cartItems">
+    <div class="media d-block d-sm-flex text-center text-sm-left">
+        <a class="cart-item-thumb mx-auto mr-sm-4" href="#"><img
+                [src]="item.imgsrc" alt="Product" class="cart-image"></a>
+        <div class="media-body pt-3">
+            <h3 class="product-card-title font-weight-semibold border-0 pb-0"><a href="#">{{item.brand}}</a>
+            </h3>
+            <div class="font-size-sm"><span class="text-muted mr-2">{{item.rating}}</span>8.5</div>
+            <div class="font-size-sm"><span class="text-muted mr-2">{{item.discountPercentage}}</span>Black</div>
+            <div class="font-size-lg text-primary pt-2">{{item.price}}</div>
+        </div>
+    </div> -->
+
+<!-- Gym Cart Page -->
+<div class="container my-5" *ngIf="cartItems.length > 0; else emptyCart">
+
+  <h2 class="text-center text-uppercase fw-bold text-light mb-4">
+    Your Gym Cart
+  </h2>
+
+  <div class="row" *ngFor="let item of cartItems">
+
+    <div class="col-12">
+      <div class="card bg-dark text-light shadow-lg rounded-4 mb-4">
+        <div class="card-body">
+
+          <div class="row align-items-center">
+
+            <!-- Product Image -->
+            <div class="col-md-2 text-center mb-3 mb-md-0">
+              <img
+                [src]="item.image"
+                class="img-fluid rounded"
+                style="max-width: 120px;"
+                alt="product"
+              />
+            </div>
+
+            <!-- Product Info -->
+            <div class="col-md-4 mb-3 mb-md-0">
+              <h5 class="fw-bold">{{ item.brand }}</h5>
+              <p class="mb-1">Rating: ⭐ {{ item.rating }}</p>
+              <p class="mb-1">Bought: {{ item.bougth }}</p>
+            </div>
+
+            <!-- Quantity -->
+            <div class="col-md-2 text-center mb-3 mb-md-0">
+              <label class="text-uppercase small d-block mb-1">Qty</label>
+
+              <div class="d-flex justify-content-center align-items-center gap-2">
+                <button
+                  class="btn btn-outline-warning btn-sm"
+                  (click)="decrease(item)">
+                  <strong>-</strong>
+                </button>
+
+                <input
+                  class="form-control text-center"
+                  style="width: 50px;"
+                  type="number"
+                  [value]="item.quantity"
+                  readonly
+                />
+
+                <button
+                  class="btn btn-outline-warning btn-sm"
+                  (click)="increase(item)">
+                  <strong>+</strong>
+                </button>
+              </div>
+
+              <p
+                class="text-warning small mt-2 mb-0"
+                *ngIf="item.quantity === 10">
+                Maximum quantity 10!
+              </p>
+
+              <!-- <p
+                class="text-warning small mt-2 mb-0"
+                *ngIf="minimum">
+                Minimum quantity 1!
+              </p> -->
+            </div>
+
+            <!-- Price -->
+            <div class="col-md-2 text-center mb-3 mb-md-0">
+              <label class="text-uppercase small">Price</label>
+              <p class="fw-bold mt-2 mb-0">
+                ₹ {{ item.price * item.quantity }}
+              </p>
+            </div>
+
+            <!-- Remove -->
+            <div class="col-md-2 text-center">
+              <button
+                class="btn btn-outline-danger btn-sm"
+                (click)="remove(item)">
+                Remove
+              </button>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Total Amount -->
+  <div class="row justify-content-end mt-4">
+    <div class="col-md-4">
+      <div class="card bg-dark text-light shadow-lg rounded-4">
+        <div class="card-body">
+
+          <div class="d-flex justify-content-between mb-3">
+            <span class="text-uppercase">Subtotal</span>
+            <span class="fw-bold">₹ {{ getTotal() }}</span>
+          </div>
+
+          <div class="d-flex justify-content-between mb-3">
+            <span class="text-uppercase">Delivery</span>
+            <span class="fw-bold text-success">Free</span>
+          </div>
+
+          <hr class="border-secondary">
+
+          <div class="d-flex justify-content-between fs-5">
+            <span class="fw-bold text-uppercase">Total</span>
+            <span class="fw-bold text-warning">
+              ₹ {{ getTotal() }}
+            </span>
+          </div>
+
+          <button class="btn btn-warning w-100 mt-4 fw-bold" routerLink="/checkout">
+            Proceed to Checkout
+          </button>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- Empty Cart -->
+<ng-template #emptyCart >
+  <div class="text-center text-light mt-md-5">
+  <h3  >
+    🛒 Your cart is empty
+  </h3>
+  
+  <button class="btn btn-warning" routerLink="/product">Shop now</button>
+  </div>
+</ng-template>
+
+
+
+
+
+<!-- Cart Summary -->
+<!-- <div class="row mt-4">
+<div class="col-md-6">
+<input type="text" class="form-control bg-dark text-light border-secondary" placeholder="Enter Coupon Code">
+</div>
+<div class="col-md-6 text-end text-light">
+</div> -->

@@ -1,0 +1,71 @@
+/* Navbar base styles */
+/* .navbar {
+  transition: background-color 0.3s ease;
+} */
+
+/* Brand/Logo */
+/* .navbar-brand {
+  font-size: 1.5rem;
+  color: #000000 !important;
+  font-weight: bold;
+} */
+
+/* Navigation links */
+/* .nav-link {
+  transition: color 0.3s ease !important;
+} */
+
+/* .nav-link:hover {
+  color: #000000 !important; 
+} */
+
+/* Dropdown menu */
+/* .dropdown-menu {
+  border: none;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+} */
+
+/* Cart badge */
+ 
+
+/* Responsive adjustments for mobile */
+/* @media (max-width: 991px) {
+  .navbar-nav {
+    text-align: center;
+  }
+}  */
+/* 
+.navlink{
+  position: relative;
+}
+
+.navlink:hover {
+  text-decoration: underline;
+  border-bottom: 2px solid rgb(0, 0, 0);
+}
+
+.navlink::after{
+   content: '';
+  opacity: 0;
+  transition: all 0.2s;
+   height: 2px;
+  width: 100%;
+  background-color: black;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+
+.navlink:hover::after{
+ 
+  opacity: 1;
+ 
+} */
+.cart-badge {
+  position: absolute;
+  top: 0;
+  right: -10px;
+  font-size: 12px;
+  padding: 4px 7px;
+  border-radius: 50%;
+}

@@ -1,0 +1,73 @@
+/* ===== PAGE TEXT ===== */
+h1, h3, h5, p, label {
+  color: #ffffff !important;
+}
+
+/* ===== TRAINING CARDS ===== */
+.training-card {
+  background: #000;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid #222;
+  transition: all 0.3s ease;
+}
+
+.training-card img {
+  height: 180px;
+  object-fit: cover;
+}
+
+.training-card .card-body {
+  background: #000;
+}
+
+/* ===== CARD HOVER EFFECT ===== */
+.training-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.8);
+}
+
+/* ===== REGISTER CARD ===== */
+.register-card {
+  background: #000;
+  border-radius: 20px;
+  border: 1px solid #222;
+}
+
+/* ===== FORM ===== */
+.form-control,
+.form-select {
+  background: #111;
+  border: 1px solid #333;
+  color: #fff;
+}
+
+.form-control::placeholder {
+  color: #aaa;
+}
+
+.form-control:focus,
+.form-select:focus {
+  background: #111;
+  border-color: #ffc107;
+  box-shadow: 0 0 0 0.15rem rgba(255, 193, 7, 0.25);
+  color: #fff;
+}
+
+/* ===== BUTTON ===== */
+.btn-warning {
+  background: linear-gradient(135deg, #ffc107, #ffb703);
+  color: #000;
+  border: none;
+  border-radius: 12px;
+}
+
+.btn-warning:hover {
+  background: linear-gradient(135deg, #ffca2c, #ffc107);
+  transform: scale(1.03);
+}
+
+/* ===== PAGE BACKGROUND (OPTIONAL) ===== */
+.container {
+  background: transparent;
+}

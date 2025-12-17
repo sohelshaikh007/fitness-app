@@ -1,0 +1,134 @@
+<div class="container my-5 pt-5">
+
+  <!-- PAGE HEADING -->
+  <div class="text-center mb-5">
+    <h1 class="fw-bold text-black">Personal Training</h1>
+    <p class="fst-italic text-light">
+      Train smarter. Get stronger. Achieve real results with certified personal trainers.
+    </p>
+  </div>
+
+  <!-- TRAINING CARDS -->
+  <div class="row g-4">
+
+    <!-- CARD 1 -->
+    <div class="col-md-3">
+      <div class="card training-card h-100">
+        <img src="assets/groupYoga.jpg" class="card-img-top" alt="Weight Training">
+        <div class="card-body">
+          <h5 class="card-title fw-bold">Yoga Classes</h5>
+          <p class="card-text fst-italic">
+            Our yoga classes help you improve flexibility, reduce stress, and achieve a balanced body and peaceful mind.
+            🧘‍♂️ 🌿
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="col-md-3">
+      <div class="card training-card h-100">
+        <img src="assets/front.jpg" class="card-img-top" alt="Weight Loss">
+        <div class="card-body">
+          <h5 class="card-title fw-bold">Weight Loss</h5>
+          <p class="card-text fst-italic">
+            Burn fat effectively with personalized cardio and diet guidance.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="col-md-3">
+      <div class="card training-card h-100">
+        <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a" class="card-img-top"
+          alt="Functional Training">
+        <div class="card-body">
+          <h5 class="card-title fw-bold">Functional Training</h5>
+          <p class="card-text fst-italic">
+            Improve mobility, balance, and overall body strength.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="col-md-3">
+      <div class="card training-card h-100">
+        <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883" class="card-img-top"
+          alt="Personal Coaching">
+        <div class="card-body">
+          <h5 class="card-title fw-bold">1-to-1 Coaching</h5>
+          <p class="card-text fst-italic">
+            Direct guidance, progress tracking, and motivation from expert trainers.
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- REGISTER FORM -->
+  <div class="row justify-content-center mt-5">
+    <div class="col-md-6">
+      <div class="card register-card shadow-lg">
+        <div class="card-body p-4">
+
+          <h3 class="fw-bold text-center mb-3 text-black">
+            Register for Personal Training
+          </h3>
+
+          <form [formGroup]="registerForm" (ngSubmit)="submitForm()">
+
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Full Name</label>
+              <input type="text" class="form-control" formControlName="name" placeholder="Enter your name">
+              <small class="text-danger" *ngIf="registerForm.get('name')?.touched && registerForm.get('name')?.invalid">
+                Name is required
+              </small>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Email</label>
+              <input type="email" class="form-control" formControlName="email" placeholder="your@email.com">
+              <small class="text-danger"
+                *ngIf="registerForm.get('email')?.touched && registerForm.get('email')?.invalid">
+                Enter a valid email
+              </small>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Phone</label>
+              <input type="text" class="form-control" formControlName="phone" placeholder="9876543210">
+              <small class="text-danger"
+                *ngIf="registerForm.get('phone')?.touched && registerForm.get('phone')?.invalid">
+                Enter 10 digit phone number
+              </small>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Fitness Goal</label>
+              <select class="form-select" formControlName="goal">
+                <option value="">Select Goal</option>
+                <option>Weight Loss</option>
+                <option>Muscle Gain</option>
+                <option>Strength Training</option>
+                <option>General Fitness</option>
+              </select>
+              <small class="text-danger" *ngIf="registerForm.get('goal')?.touched && registerForm.get('goal')?.invalid">
+                Please select a goal
+              </small>
+            </div>
+
+            <button class="btn btn-warning w-100 fw-bold mt-3" [disabled]="registerForm.invalid">
+              Register Now
+            </button>
+
+          </form>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>

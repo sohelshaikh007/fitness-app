@@ -1,0 +1,84 @@
+
+
+<div class="container mt-5 pt-5">
+  <div class="row justify-content-center">
+
+    <div class="col-md-6 col-lg-5">
+      <div class="card bg-dark text-light shadow-lg rounded-4">
+
+        <div class="card-body p-4">
+
+          <h2 class="text-center fw-bold text-warning mb-4">
+            Join Our Gym 💪
+          </h2>
+
+          <form [formGroup]="signupForm" (ngSubmit)="onSignup()">
+
+            <!-- Full Name -->
+            <div class="mb-3">
+              <label class="form-label">Full Name</label>
+              <input type="text" class="form-control"
+                placeholder="Enter your name"
+                formControlName="name">
+                <span class="text-danger" *ngIf="signupForm.get('name')?.touched && signupForm.get('name')?.invalid">Enter your name</span>
+            </div>
+
+            <!-- Email -->
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-control"
+                placeholder="Enter your email"
+                formControlName="email">
+                <span class="text-danger"*ngIf="signupForm.get('email')?.touched && signupForm.get('email')?.invalid">Enter Your Email</span>
+            </div>
+
+            <!-- Phone -->
+            <div class="mb-3">
+              <label class="form-label">Phone</label>
+              <input type="text" class="form-control"
+                placeholder="10 digit number"
+                formControlName="phone">
+                <span class="text-danger" *ngIf="signupForm.get('phone')?.touched && signupForm.get('phone')?.invalid">Enter 10 digit Phone Number</span>
+            </div>
+
+            <!-- Password -->
+            <div class="mb-3">
+              <label class="form-label">Password</label>
+              <input type="password" class="form-control"
+                placeholder="Create password"
+                formControlName="password">
+                <span class="text-danger" *ngIf="signupForm.get('password')?.invalid && signupForm.get('password')?.touched">Password Must Be 8 Character</span>
+                
+            </div>
+
+            <!-- Confirm Password -->
+            <div class="mb-4">
+              <label class="form-label">Confirm Password</label>
+              <input type="password" class="form-control"
+                placeholder="Confirm password"
+                formControlName="confirmPassword">
+            </div>
+
+            <!-- Button -->
+            <button
+              type="submit"
+              class="btn btn-warning w-100 fw-bold"
+              [disabled]="signupForm.invalid">
+              Sign Up
+            </button>
+
+          </form>
+
+          <p class="text-center mt-3">
+            Already have an account?
+            <a routerLink="/login" class="text-warning fw-semibold">
+              Login
+            </a>
+          </p>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>

@@ -1,0 +1,87 @@
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top bg-black shadow-lg">
+  <div class="container">
+
+    <!-- Brand -->
+    <a class="navbar-brand fw-bold d-flex align-items-center" routerLink="/product">
+      <i class="fas fa-dumbbell me-2 text-warning"></i>
+      GymGear Pro
+    </a>
+
+    <!-- Toggler -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Navbar Content -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+
+      <!-- Center Menu -->
+      <ul class="navbar-nav mx-auto gap-3 text-uppercase fw-semibold">
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/home" routerLinkActive="active">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/product" routerLinkActive="active">Products</a>
+        </li>
+
+        <!-- <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">
+            Categories
+          </a>
+          <ul class="dropdown-menu dropdown-menu-dark">
+            <li><a class="dropdown-item" href="#">Weights</a></li>
+            <li><a class="dropdown-item" routerLink="/cardio">Cardio</a></li>
+            <li><a class="dropdown-item" href="#">Accessories</a></li>
+          </ul>
+        </li> -->
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/gym" routerLinkActive="active">Gym</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" routerLink="/cardio" routerLinkActive="active">Personal Training</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/about">About</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/contact">Contact</a>
+        </li>
+      </ul>
+
+      <!-- Right Icons -->
+      <ul class="navbar-nav align-items-center gap-3">
+
+        <!-- Search -->
+        <li class="nav-item">
+          <a class="nav-link" title="Search">
+            <i class="fas fa-search"></i>
+          </a>
+        </li>
+
+        <!-- Cart -->
+        <li class="nav-item position-relative">
+          <a class="nav-link" routerLink="/cart">
+            <i class="fas fa-shopping-cart"></i>
+            <span
+              class="badge bg-warning text-dark position-absolute top-0 start-100 translate-middle"
+              *ngIf="cartCount > 0">
+              {{ cartCount }}
+            </span>
+          </a>
+        </li>
+
+        <!-- Profile -->
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/profile">
+            <i class="fas fa-user"></i>
+          </a>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>

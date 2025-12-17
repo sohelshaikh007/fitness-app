@@ -1,0 +1,144 @@
+<div class="container my-5">
+
+  <!-- PAGE HEADING -->
+  <div class="text-center mb-5 " style="margin-top: 80px;" >
+    <h1 class="fw-bolder text-black">Contact GymGear Pro</h1>
+    <p class="text-muted fst-italic">
+      We’re here to help you train better. Reach out anytime.
+    </p>
+  </div>
+
+  <div class="row g-5">
+
+    <!-- CONTACT FORM -->
+    <div class="col-lg-6">
+      <div class="card shadow-lg border-0 rounded-4">
+        <div class="card-body p-4">
+
+          <h4 class="fw-bold mb-3 text-light">Send Us a Message</h4>
+          <p class="text-muted mb-4">
+            Have questions about gym equipment or orders? Drop us a message.
+          </p>
+
+          <form [formGroup]="mouseForm" (ngSubmit)="onSubmit()">
+
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Full Name</label>
+              <input
+                type="text"
+                class="form-control"
+                formControlName="name"
+                placeholder="Enter your name">
+              <small
+                class="text-danger"
+                *ngIf="mouseForm.get('name')?.invalid && mouseForm.get('name')?.touched">
+                Name is required
+              </small>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Email Address</label>
+              <input
+                type="email"
+                class="form-control"
+                formControlName="email"
+                placeholder="example@email.com">
+              <small
+                class="text-danger"
+                *ngIf="mouseForm.get('email')?.invalid && mouseForm.get('email')?.touched">
+                Enter a valid email
+              </small>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Message</label>
+              <textarea
+                rows="5"
+                class="form-control"
+                formControlName="message"
+                placeholder="Type your message here..."></textarea>
+              <small
+                class="text-danger"
+                *ngIf="mouseForm.get('message')?.invalid && mouseForm.get('message')?.touched">
+                Message is required
+              </small>
+            </div>
+
+            <button
+              type="submit"
+              class="btn btn-warning w-100 fw-bold"
+              [disabled]="mouseForm.invalid">
+              Send Message
+            </button>
+
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- CONTACT INFO -->
+    <div class="col-lg-6">
+      <div class="card shadow-lg border-0 rounded-4 h-100">
+        <div class="card-body p-4">
+
+          <h4 class="fw-bold mb-4 text-light">Contact Information</h4>
+
+          <p class="mb-3">
+            <i class="fas fa-map-marker-alt text-warning me-2"></i>
+            <strong>Address:</strong> Tardeo, Mumbai – 400034
+          </p>
+
+          <p class="mb-3">
+            <i class="fas fa-phone text-warning me-2"></i>
+            <strong>Phone:</strong> +91 84336 97074
+          </p>
+
+          <p class="mb-3">
+            <i class="fas fa-envelope text-warning me-2"></i>
+            <strong>Email:</strong> gymgearpro@gmail.com
+          </p>
+
+          <p class="mb-4">
+            <i class="fas fa-clock text-warning me-2"></i>
+            <strong>Hours:</strong> Mon–Fri 9AM–6PM | Sat 10AM–4PM
+          </p>
+
+          <hr>
+
+          <!-- SOCIAL LINKS -->
+          <h6 class="fw-bold mb-3">Follow Us</h6>
+          <a href="#" class="me-3 text-dark">
+            <i class="fab fa-facebook fa-2x"></i>
+          </a>
+          <a href="#" class="me-3 text-dark">
+            <i class="fab fa-instagram fa-2x"></i>
+          </a>
+          <a href="#" class="text-dark">
+            <i class="fab fa-twitter fa-2x"></i>
+          </a>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- MAP SECTION -->
+  <div class="row mt-5">
+    <div class="col-12">
+      <h4 class="fw-bolder text-center mb-4 text-black" style="font-size: 40px;">Our Location</h4>
+
+      <div class="ratio ratio-16x9 rounded-4 shadow-lg overflow-hidden">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d241471.34879502753!2d72.66158284344453!3d18.976056767716276!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7cf2aced18ed3%3A0xbb6c733c28ef1a37!2sDVOC%20INSTITUTE%20Grant%20Road%20West!5e0!3m2!1sen!2sin!4v1765445032958!5m2!1sen!2sin"
+          style="border:0;"
+          allowfullscreen
+          loading="lazy">
+        </iframe>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
